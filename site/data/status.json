@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-13T08:28:56Z",
+  "updatedAt": "2026-12-14T00:04:29Z",
   "source": "live",
   "github": {
     "forks": 0,
     "openIssues": 4,
     "stars": 1,
     "version": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/releases/releases#get-the-latest-release\",\"status\":\"404\"}unknown",
-    "contributors": 10
+    "contributors": 9
   },
   "services": [
     {
@@ -16,7 +16,7 @@
       "target": "https://naeos.dev",
       "kind": "http",
       "status": "operational",
-      "latencyMs": 93
+      "latencyMs": 102
     },
     {
       "id": "docs",
@@ -25,7 +25,7 @@
       "target": "https://docs.naeos.dev",
       "kind": "http",
       "status": "operational",
-      "latencyMs": 89
+      "latencyMs": 281
     },
     {
       "id": "registry",
@@ -34,7 +34,7 @@
       "target": "https://registry.naeos.dev",
       "kind": "http",
       "status": "operational",
-      "latencyMs": 158
+      "latencyMs": -102
     },
     {
       "id": "realtime",
@@ -43,7 +43,7 @@
       "target": "https://ws.naeos.dev/ws",
       "kind": "ws",
       "status": "operational",
-      "latencyMs": 111
+      "latencyMs": 63
     }
   ]
 }
